@@ -1,0 +1,193 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+    color: #172554;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.robot-icon {
+    font-size: 55px;
+}
+
+h1 {
+    margin: 5px;
+    font-size: 32px;
+}
+
+header p {
+    color: #64748b;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 15px #0000000c;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+/* Лабиринт */
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    max-width: 420px;
+    margin: 20px auto;
+}
+
+.cell {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+    font-size: clamp(18px, 5vw, 28px);
+    background: #e2e8f0;
+}
+
+.wall {
+    background: #64748b;
+}
+
+.goal {
+    background: #86efac;
+}
+
+.robot {
+    background: #93c5fd;
+    outline: 3px solid #2563eb;
+}
+
+/* Команды */
+
+.controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 13px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #e2e8f0;
+    color: #172554;
+    transition: 0.2s;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    background: #bfdbfe;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Программа */
+
+#sequence {
+    min-height: 55px;
+    padding: 10px;
+    background: #f1f5f9;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+}
+
+.step {
+    padding: 7px 10px;
+    border-radius: 7px;
+    background: #bfdbfe;
+    font-weight: bold;
+}
+
+.step.current {
+    outline: 3px solid orange;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.actions button {
+    flex: 1;
+    font-size: 14px;
+}
+
+.run-button {
+    width: 100%;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    font-size: 20px;
+}
+
+.run-button:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.message {
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 12px;
+    background: white;
+    border: 1px solid #bfdbfe;
+    min-height: 50px;
+}
+
+.reset-button {
+    width: 100%;
+    background: #dbeafe;
+}
+
+.legend {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 13px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 450px) {
+    .container {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 14px;
+    }
+}
