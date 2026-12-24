@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Робот и лабиринт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+    <header>
+        <div class="robot-icon">🤖</div>
+        <h1>Робот и лабиринт</h1>
+        <p>Учимся программировать, играя!</p>
+    </header>
+
+    <section class="card">
+        <h2>🚀 Миссия: найди выход!</h2>
+        <p>
+            Помоги роботу добраться до зелёной клетки.
+            Составь программу и нажми «Проверить программу».
+        </p>
+
+        <div id="board"></div>
+
+        <div class="legend">
+            <span>🤖 Робот</span>
+            <span>🟩 Выход</span>
+            <span>⬛ Стена</span>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>🧭 Панель команд</h2>
+
+        <div class="controls">
+            <button data-dir="up">⬆️</button>
+            <button data-dir="right">➡️</button>
+            <button data-dir="down">⬇️</button>
+            <button data-dir="left">⬅️</button>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>💻 Твоя программа</h2>
+
+        <div id="sequence">
+            Здесь появятся команды...
+        </div>
+
+        <div class="actions">
+            <button id="undo">↩ Удалить</button>
+            <button id="clear">🗑 Очистить</button>
+        </div>
+
+        <p id="count">Команд: 0</p>
+    </section>
+
+    <button id="run" class="run-button">
+        ▶ Проверить программу
+    </button>
+
+    <div id="message" class="message">
+        💡 Подсказка: одна стрелка — одна команда!
+    </div>
+
+    <button id="reset" class="reset-button">
+        🔄 Начать заново
+    </button>
+
+    <section class="card">
+        <h2>🧠 Чему мы учимся?</h2>
+
+        <ul>
+            <li><b>Команда</b> — инструкция для робота.</li>
+            <li><b>Программа</b> — последовательность команд.</li>
+            <li><b>Алгоритм</b> — план действий.</li>
+            <li><b>Отладка</b> — поиск и исправление ошибок.</li>
+        </ul>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
